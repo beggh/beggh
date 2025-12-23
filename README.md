@@ -1,16 +1,12 @@
-## Hi there 👋
+Hi, I'm Prakhar 👋  
+Backend Engineer with 4+ years of experience building scalable systems.
 
-<!--
-**beggh/beggh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 I design and build distributed backend systems  
+🔹 Experienced with Java (Spring Boot), Go, Node.js  
+🔹 AWS, Kubernetes, PostgreSQL, SQS, Kafka  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I focus on
+- Scalable microservices
+- High-throughput data pipelines
+- System reliability & performance
+- Clean APIs and backend architecture
